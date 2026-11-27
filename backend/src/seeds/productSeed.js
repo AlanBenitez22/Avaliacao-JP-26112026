@@ -1,0 +1,10 @@
+export const products = [
+  { name: "Tentação de Adeptus", description: "Receita lendária de Liyue preparada lentamente com presunto defumado, caranguejo fresco, camarões selecionados e cogumelos matsutake em caldo rico.", price: "64.90", category: "Pratos Principais", imageUrl: "", rarity: 5, available: true },
+  { name: "Madame Doce (Sweet Madame)", description: "Frango assado inteiro caramelizado no mel de flores doces de Mondstadt, macio por dentro e dourado por fora.", price: "42.90", category: "Pratos Principais", imageUrl: "", rarity: 4, available: true },
+  { name: "Parcelas de Jade", description: "Trouxinhas delicadas de folhas de lótus recheadas com presunto nobre, lótus crocante e toque levemente picante de pimenta de Jueyun.", price: "38.50", category: "Pratos Principais", imageUrl: "", rarity: 4, available: true },
+  { name: "Espetinho de Frango com Cogumelos", description: "Clássico do Caçador de Cervos: cubos suculentos de frango grelhados na brasa com cogumelos frescos temperados com ervas.", price: "19.90", category: "Lanches & Porções", imageUrl: "", rarity: 4, available: true },
+  { name: "Bolinho de Camarão Dourado", description: "Camarões inteiros envolvidos em batata crocante frita até atingir a perfeição dourada.", price: "27.90", category: "Lanches & Porções", imageUrl: "", rarity: 4, available: true },
+  { name: "Tofu de Amêndoas", description: "Sobremesa sedosa e refrescante feita com leite de amêndoas doces e calda suave de flor de osmanthus.", price: "22.00", category: "Sobremesas", imageUrl: "", rarity: 4, available: true },
+  { name: "Panqueca da Hora do Chá", description: "Pilha de panquecas macias de Mondstadt servidas com frutas vermelhas frescas, chantilly artesanal e calda dourada.", price: "24.50", category: "Sobremesas", imageUrl: "", rarity: 4, available: true },
+  { name: "Cidra de Maçã de Mondstadt (Sem Álcool)", description: "Bebida artesanal refrescante da Vinícola do Alvorecer, feita com maçãs frescas prensadas e especiarias suaves.", price: "16.90", category: "Bebidas & Poções", imageUrl: "", rarity: 4, available: true },
+];
